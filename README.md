@@ -14,8 +14,8 @@ Computer Engineering student at **Kastamonu University** (Samsun, Turkey) focuse
 <!-- REPOS:START -->
 | Repository | Description | Language | Last Updated |
 | :--- | :--- | :--- | :--- |
-| [**Firewall-Hardening-Project**](https://github.com/omryild55/Firewall-Hardening-Project) | — | `—` | 2026-12-23 |
-| [**seyyah-atlas-platform**](https://github.com/omryild55/seyyah-atlas-platform) | Seyyah Atlas — 7 dilde Türkiye'nin 81 ili ve dünya gezi rehberi (TR, EN, DE, FR, ES, RU, AR) \| Multilingual Turkey & World Travel Guide covering all 81 provinces and global destinations. | `—` | 2026-12-12 |
+| [**Firewall-Hardening-Project**](https://github.com/omryild55/Firewall-Hardening-Project) | — | `Python` | 2026-12-24 |
+| [**seyyah-atlas-platform**](https://github.com/omryild55/seyyah-atlas-platform) | Seyyah Atlas — 7 dilde Türkiye'nin 81 ili ve dünya gezi rehberi (TR, EN, DE, FR, ES, RU, AR) \| Multilingual Turkey & World Travel Guide covering all 81 provinces and global destinations. | `—` | 2026-12-24 |
 | [**IOT_Nesne_Interneti**](https://github.com/omryild55/IOT_Nesne_Interneti) | — | `JavaScript` | 2026-12-06 |
 | [**tomcat**](https://github.com/omryild55/tomcat) | — | `Python` | 2026-12-06 |
 | [**Raspberry_Pi_IoT_IDS**](https://github.com/omryild55/Raspberry_Pi_IoT_IDS) | — | `Python` | 2026-12-06 |
@@ -27,5 +27,5 @@ Computer Engineering student at **Kastamonu University** (Samsun, Turkey) focuse
 | [**green-lens-backend**](https://github.com/omryild55/green-lens-backend) | — | `Python` | 2026-03-10 |
 | [**haber**](https://github.com/omryild55/haber) | — | `PHP` | 2025-06-10 |
 
-<sub>Total public projects: **12** · Last synced: 2026-12-23 23:59 UTC</sub>
+<sub>Total public projects: **12** · Last synced: 2026-12-24 05:50 UTC</sub>
 <!-- REPOS:END -->
